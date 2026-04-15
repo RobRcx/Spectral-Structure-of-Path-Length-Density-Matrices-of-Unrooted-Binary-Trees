@@ -1,0 +1,1 @@
+run --max-n 250 --samples 500 --workers 16 --print-progress

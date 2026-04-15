@@ -1,0 +1,1 @@
+--n-max 20 --distinct-shapes 500

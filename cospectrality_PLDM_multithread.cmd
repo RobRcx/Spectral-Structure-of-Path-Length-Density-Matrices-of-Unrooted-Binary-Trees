@@ -1,0 +1,12 @@
+python script.py 52 \
+  --start 29 \
+  --shape-gen-workers 28 \
+  --analysis-workers 28 \
+  --spectrum-workers 16 \
+  --paircheck-workers 16 \
+  --omp-num-threads 1 \
+  --openblas-num-threads 1 \
+  --mkl-num-threads 1 \
+  --numexpr-num-threads 1 \
+  --veclib-max-threads 1 \
+  --blis-num-threads 1
