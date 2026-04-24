@@ -1,8 +1,10 @@
 # Conjecture 1
 
 ## Files
-rational_eigenvalues_random_checker.py (script used for validation)
-conj1_summary_rational.txt (results summary)
+rational_eigenvalues_random_checker.py (script used for validation)<br>
+conj1_summary_rational.txt (results summary)<br>
+
+<br>
 
 ## Script parameters and sample command
 --n-max : the conjecture is tested for each n in [3, n-max]
