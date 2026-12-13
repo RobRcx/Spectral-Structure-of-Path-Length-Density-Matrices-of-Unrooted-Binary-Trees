@@ -1,0 +1,25 @@
+python bmep_sdp.py \
+    --formulation skums \
+    --synthetic all \
+    --n-start 4 \
+    --n-end 10 \
+    --synthetic-count 10 \
+    --seed 1 \
+    --synthetic-output-folder ../../data/instances/synthetic/skums_n4_10 \
+    --biological-instances ../../data/instances/original \
+    --compare-minus-quarter \
+    --solver CLARABEL \
+    --out skums_all_n4_10.csv
+
+
+python bmep_sdp.py \
+    --formulation skums \
+    --synthetic all \
+    --n-values 4 6 8 10 12 \
+    --synthetic-count 10 \
+    --seed 1 \
+    --synthetic-output-folder ../../data/instances/synthetic/skums_selected_n \
+    --biological-instances ../../data/instances/original \
+    --compare-minus-quarter \
+    --solver CLARABEL \
+    --out skums_selected_n.csv
